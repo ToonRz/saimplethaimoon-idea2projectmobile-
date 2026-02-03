@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">จันทรา</string>
+    <string name="select_date">เลือกวันที่</string>
+    <string name="today">วันนี้</string>
+    <string name="holy_day">วันพระ</string>
+</resources>

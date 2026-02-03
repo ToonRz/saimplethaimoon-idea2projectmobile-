@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6750A4</color>
+    <color name="primary_variant">#7F67BE</color>
+    <color name="secondary">#625B71</color>
+
+    <color name="background_primary">#FEF7FF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="info_card_background">#F3EDF7</color>
+
+    <color name="text_primary">#1D1B20</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="note_text">#E65100</color>
+    <color name="holy_day_text">#AD1457</color>
+
+    <color name="divider">#CAC4D0</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
